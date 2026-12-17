@@ -8,7 +8,7 @@ Visualizing the basins of attraction of Newton's method for nonlinear systems $F
 
 Every point of a grid is used as a starting guess. Points are coloured by the root they converge to and shaded by how fast they get there. Black regions never converge.
 
-Group project for **NUMA01 – Computational Programming with Python**, Lund University (BSc Mathematics, year 1).
+Group project for **NUMA01 – Numerical Analysis: Computational Programming with Python**, Lund University (BSc Mathematics, year 1).
 
 ## Features
 
